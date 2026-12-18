@@ -1,45 +1,47 @@
-# BUB1, BRCA1/2 and CDK Dysregulation in Oral Squamous Cell Carcinoma Progression
+## Oral Squamous Cell Carcinoma (OSCC): Transcriptomic Analysis and Biomarker Prioritisation
 ## Overview
-This project investigates transcriptomic alterations during oral squamous cell carcinoma (OSCC) progression using RNA-seq differential expression analysis and biomarker validation workflows. The study compares normal gingival/buccal epithelial tissues, dysplastic lesions, and OSCC datasets to identify dysregulated mitotic and DNA repair biomarkers including BUB1, BRCA1/2, and CDK family genes.
+This project investigates molecular changes associated with oral squamous cell carcinoma (OSCC) progression through transcriptomic analysis of publicly available gene-expression datasets. The study focuses on identifying differentially expressed genes and prioritising candidate biomarkers for further investigation.
 ## Background
 Oral squamous cell carcinoma (OSCC) develops through progressive molecular alterations involving dysregulation of proliferation-associated and mitotic checkpoint pathways. This project investigates the progressive dysregulation of BUB1 and AURKA across normal oral mucosa, dysplasia, and OSCC.
 ## Objectives
-- Identify differential expression of BUB1 and AURKA in OSCC
-- Investigate biomarker progression from normal mucosa to dysplasia and carcinoma
-- Evaluate pathways associated with proliferation and mitotic dysregulation
-- Explore translational relevance of BUB1 and AURKA in OSCC
+- Investigate gene-expression changes across normal, precancerous and cancer tissue groups using IHC.
+- Identify candidate genes associated with OSCC progression.
+- Compare findings across publicly available datasets.
+- Integrate computational findings with experimental validation.
 ## Dataset Information
 Datasets:
-- Publicly available GEO transcriptomic datasets
+- Publicly available GEO transcriptomic datasets. GSE184616 – Asian OSCC dataset and GSE30784 – UK OSCC dataset.
 - OSCC tumour samples
 - Dysplasia samples
 - Normal oral mucosa controls
-Planned Validation:
-- Immunohistochemistry (IHC)
-- Molecular docking studies
-## Computational Workflow
-RNA-seq QC → Alignment → DEG Analysis → Pathway Enrichment → Biomarker Validation → Molecular Docking
-## Tools and Platforms
--Galaxy.eu (FastQC, HISAT2, DESeq2)
-Docking: AutoDock Vina PyMOL
-TCGA-HNSC
+## Methods and Analysis
+- Public dataset retrieval and preprocessing.
+- Differential gene-expression analysis using GEO2R / DESeq2 workflows.
+- Functional annotation and enrichment analysis.
+- Candidate biomarker prioritisation.
+- Protein interaction and network analysis using STRING and Cytoscape.
+- Integration of computational findings with immunohistochemistry (IHC) observations.
+## Candidate Molecular Markers
+Genes investigated include:
+- BUB1
+- CDK1
+- PLK1
+- AURKA
+- BRCA1 
+## Experimental Component
+IHC-based validation was carried out using clinical tissue samples. Sample grading and statistical interpretation are ongoing.
+## Tools
+- Galaxy.eu
+- GEO2R
+- DESeq2
+- ToppGene
+- STRING
+- Cytoscape
 ## Current Status
-Project Status: Ongoing
-
-Expected Completion: August 2026
-
-Current Progress:
-- Dataset selection ongoing
-- RNA-seq workflow planning completed
-- Biomarker progression analysis in preparation
-## Key Biological Themes
-- Oral carcinogenesis
-- Mitotic checkpoint dysregulation
-- Translational biomarker discovery
-## Future Directions
-- Immunohistochemical validation of biomarker expression
-- Molecular docking analysis
-- Comparative transcriptomic validation across independent cohorts
-## Author
-Sriprata Ramasubramanian 
-MSc. Medical Genetics & Genomics 
+Ongoing — computational analysis, integration of validation findings and manuscript preparation.
+## Contribution
+Contributed to public transcriptomic dataset analysis, differential expression workflows, candidate biomarker investigation and integration of computational and experimental findings.
+## Limitations
+Findings from public datasets require appropriate independent validation. Clinical interpretation depends on sample annotation, grading and statistical analysis.
+## Data and Ethics
+Only publicly available datasets and approved, non-identifiable research materials are described here. No patient-identifiable information is shared.
