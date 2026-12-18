@@ -43,5 +43,12 @@ Ongoing — computational analysis, integration of validation findings and manus
 Contributed to public transcriptomic dataset analysis, differential expression workflows, candidate biomarker investigation and integration of computational and experimental findings.
 ## Limitations
 Findings from public datasets require appropriate independent validation. Clinical interpretation depends on sample annotation, grading and statistical analysis.
-## Data and Ethics
+## Data Availability
+Only publicly available datasets or materials authorised for sharing are referenced in this repository. Restricted institutional datasets and confidential research materials are not included.
+## Acknowledgements
+I acknowledge the guidance and supervision provided by the relevant research teams and mentors.
+## Author
+Sriprata Ramasubramanian
+Research Intern, Cancer Institute (WIA) | Medical Genetics and Genomics | Cancer Genomics | Computational Oncology
+[GitHub](https://github.com/SriYa-Transcriptomics)
 Only publicly available datasets and approved, non-identifiable research materials are described here. No patient-identifiable information is shared.
